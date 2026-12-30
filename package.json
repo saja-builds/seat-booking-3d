@@ -1,0 +1,11 @@
+{
+  "name": "seatscape-3d-seat-booking",
+  "version": "1.0.0",
+  "description": "3D concert hall seat picker: see the stage from your seat, then book it.",
+  "author": "Saja",
+  "license": "MIT",
+  "type": "module",
+  "scripts": { "build": "node build.mjs" },
+  "dependencies": { "three": "0.170.0", "@fontsource/inter": "^5.0.0" },
+  "devDependencies": { "esbuild": "^0.24.0" }
+}
